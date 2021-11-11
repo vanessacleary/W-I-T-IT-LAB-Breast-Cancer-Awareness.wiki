@@ -6,8 +6,8 @@ Welcome to the W-I-T-IT-LAB-Breast-Cancer-Awareness wiki!
 ![WIT-BCA Hackathon Banner](https://res.cloudinary.com/djdefbnij/image/upload/v1635248510/Hackathons/wit-hack-banner_t9rsli.jpg)
 
 ## Here we are going to capture our potential project ideas:
-1. Transgender Breast Cancer Awareness Site ⭐
-    * Utilise diverse sex groups and highlight information with a large impact on the Trans community.
+1. Transgender people Breast Cancer Awareness Site ⭐
+    * Utilise diverse sex groups and highlight information with a large impact on the Transgender People community.
 2. Breast Cancer Self-check Reminder App ⭐
     * Adding a form that will then send a reminder once a month to check their breasts, either as an email reminder or possibly like the event emails we get that then allow you to add to your calendar from the email.
 3. Automatic Chatbot to assist in self-detection 💫(potential subsection)
