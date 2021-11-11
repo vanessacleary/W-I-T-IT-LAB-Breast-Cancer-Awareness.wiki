@@ -18,3 +18,6 @@ Welcome to the W-I-T-IT-LAB-Breast-Cancer-Awareness wiki!
     * Adding a form that will then send a reminder once a month to check their breasts, either as an email reminder or possibly like the event emails we get that then allow you to add to your calendar from the email.
 6. Automatic Chatbot to assist in self-detection
     * Chatbot asks whether you are suffering with the symptoms and then directs you to the correct resources - this is very much like idea 1 - just in a different format
+7. Mindfullness around Breast Cancer
+8. Men's Breast Cancer Awareness
+    * To bring focus to a less-known affected audience.
